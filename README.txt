@@ -7,6 +7,8 @@ FILES
 - products.html       Apparel categories
 - process.html        Workflow and FAQs
 - contact.html        Project enquiry form
+- blog.html           Clothing brand and apparel production guides
+- robots.txt          Search crawler access rules
 - css/styles.css      Shared design system and responsive styling
 - js/main.js          Navigation, reveal animations, FAQ and form behavior
 - js/config.js        Business email, Instagram handle and location settings

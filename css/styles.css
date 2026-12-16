@@ -832,6 +832,202 @@ textarea {
     line-height: 1.9
 }
 
+.blog-index {
+    padding-bottom: 65px
+}
+
+.blog-toc {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px
+}
+
+.blog-toc a {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    font: 700 20px/1.2 var(--display);
+    text-transform: uppercase;
+    transition: border-color .2s, color .2s
+}
+
+.blog-toc a:hover {
+    border-color: var(--orange);
+    color: var(--orange)
+}
+
+.blog-toc span {
+    color: var(--orange);
+    font: 800 11px var(--body)
+}
+
+.blog-section {
+    border-top: 1px solid var(--line)
+}
+
+.blog-preview {
+    background: #191c18
+}
+
+.blog-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px
+}
+
+.blog-preview-grid a {
+    display: flex;
+    flex-direction: column;
+    min-height: 205px;
+    padding: 22px;
+    border: 1px solid var(--line);
+    transition: border-color .2s, transform .2s
+}
+
+.blog-preview-grid a:hover {
+    border-color: var(--orange);
+    transform: translateY(-4px)
+}
+
+.blog-preview-grid span {
+    color: var(--orange);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px
+}
+
+.blog-preview-grid h3 {
+    margin: 24px 0;
+    font: 800 26px/1 var(--display);
+    text-transform: uppercase
+}
+
+.blog-preview-grid b {
+    margin-top: auto;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.3px
+}
+
+.blog-preview-grid a:hover b {
+    color: var(--orange)
+}
+
+.blog-alt {
+    background: #191c18
+}
+
+.blog-article {
+    max-width: 900px
+}
+
+.blog-article h2 {
+    max-width: 800px;
+    margin: 15px 0 22px;
+    font: 900 clamp(42px, 7vw, 76px)/.95 var(--display);
+    letter-spacing: -.025em;
+    text-transform: uppercase
+}
+
+.blog-article h3 {
+    margin: 34px 0 8px;
+    font: 800 27px/1.1 var(--display);
+    text-transform: uppercase
+}
+
+.blog-article p {
+    max-width: 780px;
+    color: #c1c3bd;
+    font-size: 14px;
+    line-height: 1.9
+}
+
+.blog-article .article-lead {
+    max-width: 780px;
+    margin-bottom: 35px;
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.8
+}
+
+.article-note,
+.article-callout {
+    margin-top: 32px;
+    padding: 22px 25px;
+    border-left: 3px solid var(--orange);
+    background: #ffffff08
+}
+
+.article-note strong,
+.article-callout strong {
+    color: var(--orange);
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase
+}
+
+.blog-article .article-note p,
+.blog-article .article-callout p {
+    margin: 8px 0;
+    font-size: 12px
+}
+
+.article-note a {
+    display: inline-block;
+    color: var(--orange);
+    font-size: 12px;
+    text-decoration: underline;
+    text-underline-offset: 3px
+}
+
+.fabric-table-wrap {
+    margin: 30px 0;
+    overflow-x: auto
+}
+
+.fabric-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    font-size: 12px
+}
+
+.fabric-table th,
+.fabric-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top
+}
+
+.fabric-table th {
+    color: var(--orange);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase
+}
+
+.fabric-table td {
+    color: #c1c3bd
+}
+
+.fabric-table td:first-child {
+    color: var(--ink);
+    font-weight: 700
+}
+
+.print-method {
+    padding: 1px 0 14px;
+    border-bottom: 1px solid var(--line)
+}
+
+.print-method h3 {
+    margin-top: 26px
+}
+
 .breadcrumb {
     font-size: 9px;
     letter-spacing: 1.5px;
@@ -1023,6 +1219,14 @@ textarea.field {
         margin-top: 18px
     }
 
+    .blog-toc {
+        grid-template-columns: 1fr
+    }
+
+    .blog-preview-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
     .cards {
         grid-template-columns: repeat(2, 1fr)
     }
@@ -1102,6 +1306,10 @@ textarea.field {
     }
 
     .collection-grid {
+        grid-template-columns: 1fr
+    }
+
+    .blog-preview-grid {
         grid-template-columns: 1fr
     }
 
